@@ -159,6 +159,8 @@ void HD::Install() {
 
     // Increase resolution of survivor displays.
     // Also applies MSAA to eliminate aliasing.
+    // TODO: The game renders the survivor displays at one resolution and then draws them at another,
+    // creating ugly sampling artifacts; make them both the same resolution to fix this!
     Pattern = Utils::FindPattern("6A 00 F3 0F 11 86 ? ? ? ? F3 0F 11 86 ? ? ? ? F3 0F 11 86 ? ? ? ? 8B 1D");
     InjectHook(Pattern.get_first(0x2A), &CreateTextureRenderTargetHDMSAA);
 
