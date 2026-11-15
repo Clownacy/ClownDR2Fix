@@ -1,6 +1,6 @@
-# Dead Rising 2 & Off the Record visual fixes
+# Dead Rising 2 & Off the Record visual fixes and quality-of-life enhancements
 
-This project aims to fix the PC-exclusive visual issues in Dead Rising 2 and Off the Record while being as simple to install as possible, without overwriting any vanilla game files. The ultimate goal is to have visual parity with console, and in particular the Xbox 360 version of the game. There also are some small QoL additions.
+This project aims to fix the PC-exclusive visual issues in Dead Rising 2 and Off the Record while being as simple to install as possible, without overwriting any vanilla game files. The ultimate goal is to have visual parity with console, and in particular the Xbox 360 version of the game. There also are some QoL additions.
 
 ### List of global fixes:
 - **Gamma correction:** The games lacked gamma correction which resulted in them looking extremely washed out on PC. They will now match the gamma of the Xbox 360 version.
